@@ -1,0 +1,9 @@
+{
+  "name": "Географические шашки P2P",
+  "short_name": "Шашки P2P",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#05070e",
+  "theme_color": "#00e5ff",
+  "orientation": "any"
+}

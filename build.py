@@ -72,6 +72,7 @@ HTML = """
 </div>
 <div id="p2pBanner" class="p2p-banner p2p-hidden">ТВОЙ ХОД</div>
 <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="sync.js"></script>
 <script src="p2p.js"></script>
 """
 

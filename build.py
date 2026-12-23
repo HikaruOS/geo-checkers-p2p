@@ -44,6 +44,8 @@ CSS = """
   padding:8px 18px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.16em;
   background:rgba(255,45,149,.16);border:1px solid rgba(255,45,149,.5);color:#ff9ec7;
   font-family:'Segoe UI',Roboto,Arial,sans-serif;backdrop-filter:blur(8px)}
+.p2p-banner.wait{background:rgba(255,45,149,.16);border-color:rgba(255,45,149,.55);color:#ffb3d6}
+.p2p-banner.over{background:rgba(255,196,0,.16);border-color:rgba(255,196,0,.55);color:#ffe08a}
 .p2p-banner.mine{background:rgba(0,229,255,.16);border-color:rgba(0,229,255,.55);color:#9df3ff}
 @media (max-width:420px){.p2p-card{padding:20px 16px;gap:10px}}
 """
